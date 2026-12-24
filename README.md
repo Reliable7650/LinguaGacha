@@ -4,6 +4,10 @@
 <div align=center><img src="https://img.shields.io/github/v/release/neavo/LinguaGacha"/>   <img src="https://img.shields.io/github/license/neavo/LinguaGacha"/>   <img src="https://img.shields.io/github/stars/neavo/LinguaGacha"/></div>
 <p align='center'>使用 AI 能力一键翻译 小说、游戏、字幕 等文本内容的次世代文本翻译器</p>
 
+<p align="center">
+  <a href="https://x.com/Womanhood1877"><img alt="Fork contact on X · @Womanhood1877" src="https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=27272A"></a>
+</p>
+
 ## README 🌍
 - [ [中文](./README.md) ] | [ [English](./README_EN.md) ] | [ [日本語](./README_JA.md) ]
 
